@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="HelloDay - Your all-in-one daily planner.
+          Organize your life, build better habits,
+          manage expenses and achieve your goals.">
+
+    <meta name="theme-color" content="#06467F">
+
+    <title>HelloDay - Daily Planner</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F5F8FC;
+            color: #20364D;
+            margin: 0;
+            text-align: center;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: #06467F;
+            color: white;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0 0 12px;
+            letter-spacing: -1px;
+        }
+
+        header h2 {
+            font-size: 26px;
+            font-weight: 500;
+            margin: 10px 0;
+        }
+
+        header p {
+            font-size: 17px;
+            color: #DCEBFA;
+            margin: 12px 0 0;
+        }
+
+        main {
+            width: 100%;
+            max-width: 850px;
+            margin: auto;
+            padding: 35px 20px;
+            flex: 1;
+        }
+
+        main h2 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            color: #52677D;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .feature {
+            background: white;
+            padding: 26px 12px;
+            border-radius: 14px;
+            border: 1px solid #DCE5EF;
+            font-size: 15px;
+            font-weight: 500;
+            box-shadow: 0 3px 10px
+                        rgba(6, 70, 127, 0.04);
+            transition: transform 0.2s ease,
+                        box-shadow 0.2s ease;
+        }
+
+        .feature:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px
+                        rgba(6, 70, 127, 0.10);
+        }
+
+        .availability {
+            margin-top: 35px;
+            padding: 15px 10px;
+        }
+
+        .availability h3 {
+            color: #06467F;
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .developer {
+            color: #52677D;
+            font-size: 14px;
+        }
+
+        a {
+            color: #06467F;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            padding: 28px 20px;
+            background: #E1EFFC;
+            border-top: 1px solid #D5E5F5;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px 24px;
+            margin-bottom: 18px;
+        }
+
+        .footer-links a {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .support-email {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+
+        .copyright {
+            font-size: 13px;
+            color: #52677D;
+            margin-top: 18px;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 45px 15px;
+            }
+
+            header h1 {
+                font-size: 38px;
+            }
+
+            header h2 {
+                font-size: 22px;
+            }
+
+            header p {
+                font-size: 15px;
+            }
+
+            main {
+                padding: 25px 15px;
+            }
+
+            main h2 {
+                font-size: 23px;
+            }
+
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .feature {
+                padding: 22px 10px;
+                font-size: 14px;
+            }
+
+            .footer-links {
+                gap: 10px 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .feature {
+                transition: none;
+            }
+
+            .feature:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>HelloDay</h1>
+
+        <h2>Make every day count.</h2>
+
+        <p>Your plans, progress and possibilities.</p>
+    </header>
+
+    <main>
+
+        <h2>Your all-in-one daily planner</h2>
+
+        <p class="description">
+            Organize your life, build better habits
+            and achieve your goals.
+        </p>
+
+        <div class="features">
+
+            <div class="feature">
+                Calendar &amp; Tasks
+            </div>
+
+            <div class="feature">
+                Expense Tracker
+            </div>
+
+            <div class="feature">
+                Habit Tracker
+            </div>
+
+            <div class="feature">
+                Weekly Goals
+            </div>
+
+            <div class="feature">
+                Focus Zone
+            </div>
+
+            <div class="feature">
+                Smart Notes
+            </div>
+
+        </div>
+
+        <div class="availability">
+
+            <h3>Coming soon on Google Play</h3>
+
+            <p class="developer">
+                Developed by DeTechieKart Apps
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer>
+
+        <nav class="footer-links"
+             aria-label="Legal and support links">
+
+            <a href="helloday/privacy-policy.html">
+                Privacy Policy
+            </a>
+
+            <a href="helloday/terms-and-conditions.html">
+                Terms &amp; Conditions
+            </a>
+
+            <a href="helloday/account-deletion.html">
+                Account Deletion
+            </a>
+
+            <a href="mailto:de.techiekart.apps@gmail.com">
+                Contact Support
+            </a>
+
+        </nav>
+
+        <p class="support-email">
+            <a href="mailto:de.techiekart.apps@gmail.com">
+                de.techiekart.apps@gmail.com
+            </a>
+        </p>
+
+        <p class="copyright">
+            &copy; 2026 DeTechieKart Apps.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
