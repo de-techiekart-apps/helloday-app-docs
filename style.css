@@ -190,3 +190,7 @@ footer p {
         font-size: 14px;
     }
 }
+
+.document a:not(.button) { text-decoration: underline; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #B77908; outline-offset: 4px; }
+@media print { header, footer { display: none; } .document { border: 0; box-shadow: none; padding: 0; } body { background: white; } }
